@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Database Admin</title>
+    <link rel="stylesheet" href="database.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Data Management</h1>
+        <div id="data-table"></div>
+        <h2>Add New Entry</h2>
+        <form id="add-form">
+            <input type="text" id="add-name" placeholder="Name" required>
+            <input type="email" id="add-email" placeholder="Email" required>
+            <input type="text" id="add-subject" placeholder="Subject" required>
+            <textarea id="add-message" placeholder="Message" required></textarea>
+            <button type="submit">Add Entry</button>
+        </form>
+    </div>
+    <script src="database.js"></script>
+</body>
+</html>

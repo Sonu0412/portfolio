@@ -1,0 +1,16 @@
+[
+     {
+        "id": 1,
+        "name": "Shreyas",
+        "email": "shreyas@gmail.com",
+        "subject": "hi",
+        "message": "hello how are you"
+    },
+    {
+        "id": 2,
+        "name": "Ankush",
+        "email": "ankush@gmail.com",
+        "subject": "goood",
+        "message": "i am fine"
+     }
+]
